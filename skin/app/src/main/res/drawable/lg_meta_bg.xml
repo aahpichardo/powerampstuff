@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+    Fondo de las líneas de metadatos (título/artista) en la pantalla principal.
+
+    Poweramp usa un level-list: sin interacción no hay fondo, y al abrir el
+    popup de información se pinta la superficie. Mantenemos ese comportamiento
+    para no ensuciar la carátula, pero con cristal.
+-->
+<level-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:minLevel="@com.maxmpz.audioplayer:integer/ITEM_BG_LEVEL_POPUP"
+        android:maxLevel="10000"
+        android:drawable="@drawable/lg_pill" />
+
+    <item android:minLevel="0" android:maxLevel="0">
+        <ripple android:color="?com.maxmpz.audioplayer:colorBgPrimaryAlpha">
+            <item android:id="@android:id/mask">
+                <shape android:shape="rectangle">
+                    <corners android:radius="40dp" />
+                    <solid android:color="#FFFFFFFF" />
+                </shape>
+            </item>
+        </ripple>
+    </item>
+</level-list>

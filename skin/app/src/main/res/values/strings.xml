@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <string name="app_name">Liquid Glass</string>
+    <string name="skin_name">Liquid Glass</string>
+    <string name="skin_author">aahpichardo</string>
+    <string name="skin_description">Cristal oscuro, discreto y moderno. Pensado para escuchar, no para distraer.</string>
+
+    <string name="app_subtitle">Skin para Poweramp v3</string>
+    <string name="app_intro">Cristal translúcido sobre la carátula difuminada. Sin cambios de layout: solo color, luz, bordes y movimiento.</string>
+
+    <string name="apply_skin">Aplicar en Poweramp</string>
+    <string name="open_skin_settings">Ajustes de la skin</string>
+    <string name="open_poweramp">Abrir Poweramp</string>
+
+    <string name="poweramp_missing">Poweramp no está instalado</string>
+    <string name="poweramp_ready">Poweramp detectado</string>
+    <string name="apply_hint">Si Poweramp estaba abierto, la skin se recarga al aplicarla. Si no la ves, vuelve a aplicarla.</string>
+
+    <string name="options_appearance">Apariencia</string>
+    <string name="options_background">Fondo</string>
+
+    <string name="opt_glass_tint">Tinte del cristal</string>
+    <string name="opt_glass_tint_summary">Color base de las superficies translúcidas</string>
+    <string name="tint_smoke">Humo</string>
+    <string name="tint_graphite">Grafito</string>
+    <string name="tint_midnight">Noche</string>
+
+    <string name="opt_background">Fondo</string>
+    <string name="opt_background_summary">La carátula difuminada es el fondo natural del cristal</string>
+    <string name="bg_cover">Carátula difuminada</string>
+    <string name="bg_solid">Sólido</string>
+    <string name="bg_wallpaper">Wallpaper del sistema</string>
+    <string name="bg_wallpaper_summary">Experimental: muestra el fondo del sistema sin desenfoque</string>
+
+    <string name="msg_title">Sobre esta skin</string>
+    <string name="msg_body">Liquid Glass no modifica la biblioteca ni la reproducción. Poweramp sigue siendo el reproductor. El efecto de cristal usa el desenfoque de carátula que ya genera Poweramp; no hay blur en vivo del wallpaper.</string>
+
+    <string name="not_installed_hint">Instala Poweramp v3 para usar esta skin.</string>
+    <string name="theme_applied_toast">Skin aplicada. Vuelve a Poweramp.</string>
+</resources>

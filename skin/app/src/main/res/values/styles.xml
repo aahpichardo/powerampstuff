@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+    Liquid Glass — estilos de la skin.
+
+    Reglas:
+      - Todos los estilos derivan de un estilo de Poweramp.
+      - Se cambian color, bordes, luz, tamaños y fondos; nunca layouts.
+      - El cristal vive sobre el fondo de carátula difuminada (Milk) de Poweramp.
+
+    Documentación: poweramp_skin_sdk/reference_resources
+-->
+
+<resources xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:ignore="ResourceCycle,NewApi">
+
+    <!-- =====================================================================
+         TEMA PRINCIPAL
+         ===================================================================== -->
+
+    <style name="LiquidGlass" parent="com.maxmpz.audioplayer:style/Base_ActivityTheme_Black">
+        <!-- Ventana -->
+        <item name="android:windowBackground">@color/lg_window_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">#FF000001</item>
+        <item name="android:navigationBarDividerColor">#0000</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="com.maxmpz.audioplayer:statusBarBg">#0000</item>
+        <item name="com.maxmpz.audioplayer:navigationBarBg">#0000</item>
+
+        <!-- Esquinas: superficies amplias y suaves, elementos pequeños contenidos -->
+        <item name="com.maxmpz.audioplayer:corners_navbar">24dp</item>
+        <item name="com.maxmpz.audioplayer:corners_popup">20dp</item>
+        <item name="com.maxmpz.audioplayer:corners_medium">16dp</item>
+        <item name="com.maxmpz.audioplayer:corners_medium_plus">18dp</item>
+        <item name="com.maxmpz.audioplayer:corners_medium_minus">12dp</item>
+        <item name="com.maxmpz.audioplayer:corners_searchbar">18dp</item>
+        <item name="com.maxmpz.audioplayer:corners_mini">10dp</item>
+        <item name="com.maxmpz.audioplayer:corners_nav_button">10dp</item>
+        <item name="com.maxmpz.audioplayer:corners_large">26dp</item>
+        <item name="com.maxmpz.audioplayer:corners_small">8dp</item>
+        <item name="com.maxmpz.audioplayer:corners_generic">16dp</item>
+        <item name="com.maxmpz.audioplayer:corners_text_bg">10dp</item>
+        <item name="com.maxmpz.audioplayer:corners_small_labels">10dp</item>
+        <item name="com.maxmpz.audioplayer:corners_toast">18dp</item>
+
+        <!-- Portadas -->
+        <item name="com.maxmpz.audioplayer:corners_aa_scene_aa">26dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_tracks">16dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_albums">16dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_other">matchHeight</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_tracks_zoomed">16dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">16dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_other_zoomed">matchHeight</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_tracks_grid">16dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_albums_grid">16dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_other_grid">matchHeight</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_tracks_grid_zoomed">16dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">16dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_other_grid_zoomed">matchHeight</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_tracks_small">12dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_tracks_menu">12dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_albums_menu">12dp</item>
+        <item name="com.maxmpz.audioplayer:corners_aa_other_menu">matchHeight</item>
+        <item name="com.maxmpz.audioplayer:corners_miniplayer_aa">12dp</item>
+
+        <!-- Texto -->
+        <item name="android:textColorPrimary">@color/lg_text_primary</item>
+        <item name="android:textColorSecondary">@color/lg_text_secondary</item>
+        <item name="android:textColorTertiary">@color/lg_text_tertiary</item>
+        <item name="android:textColorPrimaryInverse">@color/lg_text_primary</item>
+        <item name="com.maxmpz.audioplayer:colorPrimary">@color/lg_text_primary</item>
+        <item name="com.maxmpz.audioplayer:colorAccent">@color/lg_accent</item>
+        <item name="com.maxmpz.audioplayer:colorControlNormal">@color/lg_icon</item>
+        <item name="com.maxmpz.audioplayer:colorControlActivated">@color/lg_accent</item>
+        <item name="com.maxmpz.audioplayer:colorControlHighlight">@color/lg_ripple</item>
+
+        <!-- Superficies -->
+        <item name="com.maxmpz.audioplayer:colorBgPrimary">@color/lg_bg_primary</item>
+        <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">@color/lg_bg_primary_alpha</item>
+        <item name="com.maxmpz.audioplayer:colorBgLessAlpha">@color/lg_bg_less_alpha</item>
+        <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">@color/lg_bg_strict_alpha</item>
+        <item name="com.maxmpz.audioplayer:colorBgPlayerButton">@color/lg_bg_player_button</item>
+        <item name="com.maxmpz.audioplayer:colorBgLight">@color/lg_bg_light</item>
+        <item name="com.maxmpz.audioplayer:colorBgCheckedLight">@color/lg_bg_checked_light</item>
+        <item name="com.maxmpz.audioplayer:colorBgNavbar">@color/lg_bg_navbar</item>
+        <item name="com.maxmpz.audioplayer:colorBgTransparentNavbar">@color/lg_bg_navbar</item>
+        <item name="com.maxmpz.audioplayer:colorAABgColor">@color/lg_window_bg</item>
+
+        <item name="com.maxmpz.audioplayer:colorShade">#800B0D12</item>
+        <item name="com.maxmpz.audioplayer:colorBgSeekbarLine">@color/lg_seekbar_bg</item>
+        <item name="com.maxmpz.audioplayer:colorSeekbarBg">@color/lg_seekbar_bg</item>
+        <item name="com.maxmpz.audioplayer:colorSeekbarProgress">@color/lg_seekbar_progress</item>
+        <item name="com.maxmpz.audioplayer:colorSeekbarThumb">@color/lg_seekbar_thumb</item>
+        <item name="com.maxmpz.audioplayer:colorWaveseekTint">@null</item>
+
+        <!-- Cristal y bordes -->
+        <item name="com.maxmpz.audioplayer:colorStroke">@color/lg_stroke</item>
+        <item name="com.maxmpz.audioplayer:colorSeparator">@color/lg_separator</item>
+        <item name="com.maxmpz.audioplayer:colorSeparatorLight">@color/lg_separator_light</item>
+        <item name="com.maxmpz.audioplayer:colorTextBgAlpha">@color/lg_text_bg_alpha</item>
+        <item name="com.maxmpz.audioplayer:colorLessContrast">@color/lg_icon_less</item>
+        <item name="com.maxmpz.audioplayer:colorLessContrastRipple">@color/lg_ripple</item>
+        <item name="com.maxmpz.audioplayer:colorPlaybackRipple">@color/lg_playback_ripple</item>
+        <item name="com.maxmpz.audioplayer:colorItemPlayingMark">@color/lg_item_playing_mark</item>
+        <item name="com.maxmpz.audioplayer:colorDraggedBg">@color/lg_dragged_bg</item>
+        <item name="com.maxmpz.audioplayer:colorScrollPopupBg">@color/lg_scroll_popup_bg</item>
+        <item name="com.maxmpz.audioplayer:colorAZBg">@color/lg_az_bg</item>
+        <item name="com.maxmpz.audioplayer:colorAZPressed">@color/lg_az_pressed</item>
+        <item name="com.maxmpz.audioplayer:colorAZSeparator">#0000</item>
+        <item name="com.maxmpz.audioplayer:colorFastScroller">@color/lg_fast_scroller</item>
+        <item name="com.maxmpz.audioplayer:colorFastScrollerPressed">@color/lg_fast_scroller_pressed</item>
+        <item name="com.maxmpz.audioplayer:colorFastScrollerTrack">#0000</item>
+
+        <!-- Iconos -->
+        <item name="com.maxmpz.audioplayer:colorIconPrimary">@color/lg_icon</item>
+        <item name="com.maxmpz.audioplayer:colorIconPrimaryForced">@color/lg_icon</item>
+        <item name="com.maxmpz.audioplayer:colorIconLessContrast">@color/lg_icon_less</item>
+        <item name="com.maxmpz.audioplayer:colorIconInverse">@color/lg_icon</item>
+        <item name="com.maxmpz.audioplayer:colorIconInverseForced">@color/lg_icon</item>
+        <item name="com.maxmpz.audioplayer:colorIconDisabled">@color/lg_icon_disabled</item>
+        <item name="com.maxmpz.audioplayer:colorTextDisabled">@color/lg_text_disabled</item>
+        <item name="com.maxmpz.audioplayer:colorTextDisabledSecondary">@color/lg_text_disabled_secondary</item>
+        <item name="com.maxmpz.audioplayer:colorInverse">@color/lg_text_primary</item>
+        <item name="com.maxmpz.audioplayer:colorBgInverse">#0B0D12</item>
+        <item name="com.maxmpz.audioplayer:colorBgInverseChecked">#1A1F27</item>
+
+        <item name="com.maxmpz.audioplayer:colorTrackMeta">@color/lg_track_meta</item>
+        <item name="com.maxmpz.audioplayer:colorTrackNum">@color/lg_track_num</item>
+        <item name="com.maxmpz.audioplayer:colorOnAABg">@color/lg_text_primary</item>
+        <item name="com.maxmpz.audioplayer:colorOnAABgLessContrast">@color/lg_text_secondary</item>
+        <item name="com.maxmpz.audioplayer:colorAltTitle">@color/lg_text_primary</item>
+        <item name="com.maxmpz.audioplayer:colorAltMenu">@color/lg_icon_less</item>
+        <item name="com.maxmpz.audioplayer:colorRating">@color/lg_accent</item>
+        <item name="com.maxmpz.audioplayer:colorMetaInfo">@color/lg_text_secondary</item>
+
+        <!-- Botones de reproducción -->
+        <item name="com.maxmpz.audioplayer:colorPlayButtonsBg">@color/lg_play_bg</item>
+        <item name="com.maxmpz.audioplayer:colorPlayButtonsStroke">@color/lg_play_stroke</item>
+        <item name="com.maxmpz.audioplayer:colorPlayButtonsTint">@color/lg_icon</item>
+
+        <!-- Ayudas / hints -->
+        <item name="com.maxmpz.audioplayer:colorBgHelp">@color/lg_bg_help</item>
+        <item name="com.maxmpz.audioplayer:colorBgHelpEnd">@color/lg_bg_help_end</item>
+        <item name="com.maxmpz.audioplayer:colorStrokeHelp">#80FFFFFF</item>
+        <item name="com.maxmpz.audioplayer:colorBgPositive">@color/lg_bg_positive</item>
+
+        <!-- Barra de navegación flotante -->
+        <item name="com.maxmpz.audioplayer:navbar_marginLR">10dp</item>
+        <item name="com.maxmpz.audioplayer:navbar_marginB">8dp</item>
+        <item name="com.maxmpz.audioplayer:navbar_marginT">4dp</item>
+        <item name="com.maxmpz.audioplayer:navbar_elevation">0dp</item>
+        <item name="com.maxmpz.audioplayer:bottom_toolbar_elevation">0dp</item>
+
+        <item name="com.maxmpz.audioplayer:Navbar">@style/LiquidGlass_Navbar</item>
+        <item name="com.maxmpz.audioplayer:Navbar_scene_navbar_1line_sheet">@style/LiquidGlass_Navbar_scene_navbar_1line_sheet</item>
+        <item name="com.maxmpz.audioplayer:Navbar_scene_navbar_2lines">@style/LiquidGlass_Navbar_scene_navbar_2lines</item>
+
+        <!-- Fondo y desenfoque -->
+        <item name="com.maxmpz.audioplayer:TopMilk">@style/LiquidGlass_TopMilk</item>
+        <item name="com.maxmpz.audioplayer:aaEffectList">@style/LiquidGlass_MilkList</item>
+        <item name="com.maxmpz.audioplayer:aaEffectReadable">@style/LiquidGlass_MilkReadable</item>
+
+        <!-- Lista -->
+        <item name="com.maxmpz.audioplayer:TopListWidget">@style/LiquidGlass_TopListWidget</item>
+
+        <!-- Botones principales -->
+        <item name="com.maxmpz.audioplayer:main_play">@drawable/lg_main_play</item>
+        <item name="com.maxmpz.audioplayer:main_pro_pause">@drawable/lg_main_pause</item>
+
+        <!-- Waveseek -->
+        <item name="com.maxmpz.audioplayer:TopWaveseek">@style/LiquidGlass_TopWaveseek</item>
+        <item name="com.maxmpz.audioplayer:waveseek_bar">@drawable/lg_bar</item>
+        <item name="com.maxmpz.audioplayer:waveseek_elapsedbar">@drawable/lg_elapsedbar</item>
+
+        <!-- Detalles de interfaz -->
+        <item name="com.maxmpz.audioplayer:TopMetaInfo">@style/LiquidGlass_TopMetaInfo</item>
+        <item name="com.maxmpz.audioplayer:TopMetaInfoLabel">@style/LiquidGlass_TopMetaInfoLabel</item>
+        <item name="com.maxmpz.audioplayer:ItemTrackMenu">@style/LiquidGlass_ItemTrackMenu</item>
+        <item name="com.maxmpz.audioplayer:ItemTextMenu">@style/LiquidGlass_ItemTextMenu</item>
+        <item name="com.maxmpz.audioplayer:ItemHeaderButtonsBg">@style/LiquidGlass_ItemHeaderButtonsBg</item>
+        <item name="com.maxmpz.audioplayer:ItemHeaderButtonsBg_scene_header">@style/LiquidGlass_ItemHeaderButtonsBg_scene_header</item>
+    </style>
+
+    <!-- =====================================================================
+         CRISTAL
+         ===================================================================== -->
+
+    <style name="LiquidGlass_Navbar" parent="com.maxmpz.audioplayer:Navbar">
+        <item name="android:background">@drawable/lg_navbar</item>
+        <item name="android:elevation">0dp</item>
+        <item name="android:outlineProvider">none</item>
+    </style>
+
+    <style name="LiquidGlass_Navbar_scene_navbar_1line_sheet"
+        parent="com.maxmpz.audioplayer:Navbar_scene_navbar_1line_sheet">
+        <item name="android:background">@drawable/lg_navbar</item>
+        <item name="com.maxmpz.audioplayer:applyViewParams">true</item>
+    </style>
+
+    <style name="LiquidGlass_Navbar_scene_navbar_2lines"
+        parent="com.maxmpz.audioplayer:Navbar_scene_navbar_2lines">
+        <item name="android:background">@drawable/lg_navbar</item>
+        <item name="com.maxmpz.audioplayer:applyViewParams">true</item>
+    </style>
+
+    <style name="LiquidGlass_ItemTrackMenu" parent="com.maxmpz.audioplayer:ItemTrackMenu">
+        <item name="android:background">@drawable/lg_ripple</item>
+    </style>
+
+    <style name="LiquidGlass_ItemTextMenu" parent="com.maxmpz.audioplayer:ItemTextMenu">
+        <item name="android:background">@drawable/lg_ripple</item>
+    </style>
+
+    <style name="LiquidGlass_ItemHeaderButtonsBg" parent="com.maxmpz.audioplayer:ItemHeaderButtonsBg">
+        <item name="android:background">@drawable/lg_header_scrim</item>
+    </style>
+
+    <style name="LiquidGlass_ItemHeaderButtonsBg_scene_header"
+        parent="com.maxmpz.audioplayer:ItemHeaderButtonsBg_scene_header">
+        <item name="android:background">@drawable/lg_header_scrim</item>
+        <item name="com.maxmpz.audioplayer:applyViewParams">true</item>
+    </style>
+
+    <style name="LiquidGlass_TopMetaInfo" parent="com.maxmpz.audioplayer:TopMetaInfo">
+        <item name="com.maxmpz.audioplayer:lineBackground">@drawable/lg_meta_bg</item>
+    </style>
+
+    <style name="LiquidGlass_TopMetaInfoLabel" parent="com.maxmpz.audioplayer:TopMetaInfoLabel">
+        <item name="android:textColor">@color/lg_text_secondary</item>
+    </style>
+
+    <!-- =====================================================================
+         FONDO Y MOVIMIENTO
+         ===================================================================== -->
+
+    <style name="LiquidGlass_TopMilk" parent="com.maxmpz.audioplayer:TopMilk">
+        <!-- Multiplicadores: no los pisa la preferencia del usuario. -->
+        <item name="com.maxmpz.audioplayer:aaBlurSaturationMult">0.85</item>
+        <item name="com.maxmpz.audioplayer:aaBlurIntensityMult">0.92</item>
+        <item name="com.maxmpz.audioplayer:aaBlurDarken">0.68</item>
+    </style>
+
+    <style name="LiquidGlass_MilkList" parent="com.maxmpz.audioplayer:ActivityTheme_Black_MilkViewEffect_List">
+        <item name="com.maxmpz.audioplayer:aaBlurLevel">6</item>
+        <item name="com.maxmpz.audioplayer:aaBlurScaleSize">10</item>
+        <item name="com.maxmpz.audioplayer:aaBlurSaturation">1.05</item>
+        <item name="com.maxmpz.audioplayer:aaBlurIntensity">0.5</item>
+        <item name="com.maxmpz.audioplayer:aaBlurDarken">0.6</item>
+        <item name="com.maxmpz.audioplayer:aaBlurPinLight">-1</item>
+    </style>
+
+    <style name="LiquidGlass_MilkReadable" parent="com.maxmpz.audioplayer:ActivityTheme_Black_MilkViewEffect_Lyrics">
+        <item name="com.maxmpz.audioplayer:aaBlurLevel">6</item>
+        <item name="com.maxmpz.audioplayer:aaBlurScaleSize">6</item>
+        <item name="com.maxmpz.audioplayer:aaBlurSaturation">1.0</item>
+        <item name="com.maxmpz.audioplayer:aaBlurIntensity">0.4</item>
+        <item name="com.maxmpz.audioplayer:aaBlurDarken">0.5</item>
+        <item name="com.maxmpz.audioplayer:aaBlurPinLight">-1</item>
+    </style>
+
+    <style name="LiquidGlass_TopListWidget" parent="com.maxmpz.audioplayer:TopListWidget">
+        <item name="com.maxmpz.audioplayer:listSubstyle">@style/LiquidGlass_ListSubstyle</item>
+    </style>
+
+    <style name="LiquidGlass_ListSubstyle" parent="com.maxmpz.audioplayer:ListSubstyle">
+        <item name="com.maxmpz.audioplayer:aaMaxYRotation">0</item>
+        <item name="com.maxmpz.audioplayer:aaMaxZRotation">0</item>
+        <item name="com.maxmpz.audioplayer:aaMaxScale">1</item>
+        <item name="com.maxmpz.audioplayer:aaDenseFactor">0.75</item>
+    </style>
+
+    <style name="LiquidGlass_TopWaveseek" parent="com.maxmpz.audioplayer:TopWaveseek">
+        <item name="com.maxmpz.audioplayer:divisor">50%</item>
+        <item name="com.maxmpz.audioplayer:divisorSize">1dp</item>
+        <item name="com.maxmpz.audioplayer:barSpacing">1.5dp</item>
+        <item name="com.maxmpz.audioplayer:numBars">90</item>
+        <item name="com.maxmpz.audioplayer:minBarHeight">3dp</item>
+        <item name="com.maxmpz.audioplayer:fadeSidebars">true</item>
+    </style>
+
+    <!-- =====================================================================
+         OPCIONES
+         ===================================================================== -->
+
+    <style name="LiquidGlass_TintGraphite">
+        <item name="com.maxmpz.audioplayer:colorBgPrimary">#E60D0F13</item>
+        <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#990D0F13</item>
+        <item name="com.maxmpz.audioplayer:colorBgLessAlpha">#CC0F1116</item>
+        <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#F20C0E12</item>
+        <item name="com.maxmpz.audioplayer:colorBgLight">#B816181D</item>
+        <item name="com.maxmpz.audioplayer:colorBgNavbar">#A1101216</item>
+        <item name="com.maxmpz.audioplayer:colorAABgColor">#0A0B0E</item>
+        <item name="com.maxmpz.audioplayer:colorBgTransparentNavbar">#A1101216</item>
+    </style>
+
+    <style name="LiquidGlass_TintMidnight">
+        <item name="com.maxmpz.audioplayer:colorBgPrimary">#E60C1220</item>
+        <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#990C1220</item>
+        <item name="com.maxmpz.audioplayer:colorBgLessAlpha">#CC0E1424</item>
+        <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#F20A0F1B</item>
+        <item name="com.maxmpz.audioplayer:colorBgLight">#B8192336</item>
+        <item name="com.maxmpz.audioplayer:colorBgNavbar">#A1131B2E</item>
+        <item name="com.maxmpz.audioplayer:colorAABgColor">#080C14</item>
+        <item name="com.maxmpz.audioplayer:colorBgTransparentNavbar">#A1131B2E</item>
+    </style>
+
+    <style name="LiquidGlass_Solid">
+        <item name="com.maxmpz.audioplayer:TopMilk">@style/LiquidGlass_TopMilkHidden</item>
+        <item name="android:windowBackground">@color/lg_bg_solid</item>
+    </style>
+
+    <style name="LiquidGlass_TopMilkHidden" parent="com.maxmpz.audioplayer:TopMilk">
+        <item name="android:visibility">gone</item>
+    </style>
+
+    <style name="LiquidGlass_Wallpaper">
+        <item name="android:windowShowWallpaper">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="com.maxmpz.audioplayer:TopMilk">@style/LiquidGlass_TopMilkHidden</item>
+    </style>
+
+</resources>

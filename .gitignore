@@ -1,27 +1,30 @@
-# Compiled class file
+# Java / Kotlin
 *.class
+.hs_err_pid*
+replay_pid*
 
-# Log file
+# Logs
 *.log
 
-# BlueJ files
-*.ctxt
+# Gradle / Android
+.gradle/
+build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+.kotlin/
 
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
+# IDE
+.idea/
+*.iml
+.DS_Store
 
-# Package Files #
-*.jar
-*.war
-*.nar
-*.ear
+# Paquetes y binarios
 *.zip
 *.tar.gz
 *.rar
+*.jar
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
-hs_err_pid*
-replay_pid*
-
-# Kotlin Gradle plugin data, see https://kotlinlang.org/docs/whatsnew20.html#new-directory-for-kotlin-data-in-gradle-projects
-.kotlin/
+# Excepciones: el wrapper y los assets propios sí se versionan
+!skin/gradle/wrapper/gradle-wrapper.jar

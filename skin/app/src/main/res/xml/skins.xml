@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+    Liquid Glass — definición de la skin y sus opciones.
+
+    targetBuild: build de Poweramp contra el que se compila.
+    Las opciones se aplican como estilos superpuestos (overlapStyle) encima del tema.
+-->
+
+<skins xmlns:android="http://schemas.android.com/apk/res/android"
+    targetBuild="1035">
+
+    <skin
+        name="@string/skin_name"
+        author="@string/skin_author"
+        description="@string/skin_description"
+        style="@style/LiquidGlass"
+        allowNewPadding="true">
+
+        <category name="@string/options_appearance">
+            <radio
+                key="lg_glass_tint"
+                name="@string/opt_glass_tint"
+                summary="@string/opt_glass_tint_summary"
+                defaultValue="">
+
+                <option
+                    name="@string/tint_smoke"
+                    overlapStyle="" />
+
+                <option
+                    name="@string/tint_graphite"
+                    overlapStyle="@style/LiquidGlass_TintGraphite" />
+
+                <option
+                    name="@string/tint_midnight"
+                    overlapStyle="@style/LiquidGlass_TintMidnight" />
+            </radio>
+        </category>
+
+        <category name="@string/options_background">
+            <radio
+                key="lg_background"
+                name="@string/opt_background"
+                summary="@string/opt_background_summary"
+                defaultValue="">
+
+                <option
+                    name="@string/bg_cover"
+                    overlapStyle="" />
+
+                <option
+                    name="@string/bg_solid"
+                    overlapStyle="@style/LiquidGlass_Solid" />
+
+                <option
+                    name="@string/bg_wallpaper"
+                    summary="@string/bg_wallpaper_summary"
+                    overlapStyle="@style/LiquidGlass_Wallpaper" />
+            </radio>
+        </category>
+
+        <msg
+            line1="@string/msg_title"
+            smallLine1="@string/msg_body" />
+    </skin>
+
+</skins>

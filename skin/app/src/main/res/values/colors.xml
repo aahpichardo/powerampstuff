@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+    Liquid Glass — paleta de la skin.
+
+    El cristal se construye siempre sobre el fondo de carátula difuminada de
+    Poweramp. Los colores aquí definen el tinte, el borde y el brillo, no el blur.
+-->
+
+<resources>
+    <!-- Superficies -->
+    <color name="lg_window_bg">#0B0D12</color>
+    <color name="lg_bg_primary">#E611141A</color>
+    <color name="lg_bg_primary_alpha">#9911141A</color>
+    <color name="lg_bg_player_button">#B3121720</color>
+    <color name="lg_bg_less_alpha">#CC12161D</color>
+    <color name="lg_bg_strict_alpha">#F20E1117</color>
+    <color name="lg_bg_light">#B81A1F27</color>
+    <color name="lg_bg_checked_light">#CC252B35</color>
+    <color name="lg_bg_navbar">#A1121720</color>
+    <color name="lg_bg_solid">#0B0D12</color>
+
+    <!-- Cristal -->
+    <color name="lg_glass_fill">#73151A22</color>
+    <color name="lg_glass_edge">#24FFFFFF</color>
+    <color name="lg_glass_highlight">#12FFFFFF</color>
+    <color name="lg_play_bg">#30FFFFFF</color>
+    <color name="lg_play_stroke">#80FFFFFF</color>
+
+    <!-- Texto -->
+    <color name="lg_text_primary">#F4F6FA</color>
+    <color name="lg_text_secondary">#A8AFBC</color>
+    <color name="lg_text_tertiary">#C6CCD6</color>
+    <color name="lg_text_disabled">#5C626D</color>
+    <color name="lg_text_disabled_secondary">#525863</color>
+    <color name="lg_track_meta">#9199A7</color>
+    <color name="lg_track_num">#7F8794</color>
+
+    <!-- Iconos y acentos -->
+    <color name="lg_icon">#F4F6FA</color>
+    <color name="lg_icon_less">#C2C8D2</color>
+    <color name="lg_icon_disabled">#7E8790</color>
+    <color name="lg_accent">#EAF0FA</color>
+    <color name="lg_ripple">#2EFFFFFF</color>
+    <color name="lg_playback_ripple">#40FFFFFF</color>
+
+    <!-- Líneas -->
+    <color name="lg_stroke">#26FFFFFF</color>
+    <color name="lg_separator">#1BFFFFFF</color>
+    <color name="lg_separator_light">#0FFFFFFF</color>
+    <color name="lg_text_bg_alpha">#B30B0D12</color>
+    <color name="lg_scrim_start">#000B0D12</color>
+    <color name="lg_scrim_end">#D90B0D12</color>
+
+    <!-- Controles -->
+    <color name="lg_seekbar_bg">#3DFFFFFF</color>
+    <color name="lg_seekbar_progress">#EAF0FA</color>
+    <color name="lg_seekbar_thumb">#F4F6FA</color>
+    <color name="lg_waveseek_tint">#66EAF0FA</color>
+    <color name="lg_item_playing_mark">#14FFFFFF</color>
+    <color name="lg_dragged_bg">#8C1A1F27</color>
+    <color name="lg_scroll_popup_bg">#CC1A1F27</color>
+    <color name="lg_az_bg">#991A1F27</color>
+    <color name="lg_az_pressed">#F4F6FA</color>
+    <color name="lg_fast_scroller">#8CFFFFFF</color>
+    <color name="lg_fast_scroller_pressed">#E6FFFFFF</color>
+    <color name="lg_bg_help">#331A1F27</color>
+    <color name="lg_bg_help_end">#331A1F27</color>
+    <color name="lg_bg_positive">#33FFFFFF</color>
+</resources>
